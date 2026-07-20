@@ -84,7 +84,7 @@ npm test
 - Build a complete, well-structured project from scratch
 - Follow [Conventional Commits](https://www.conventionalcommits.org/) for clear Git history
 - Maintain clean, readable code suitable for professional review
-- Document the project so others can set it up easily
+
 
 ## License
 
