@@ -2,6 +2,8 @@
 
 A capstone project built during my internship to practice modern development workflows, AI-assisted coding, and professional Git practices.
 
+> **Status:** Early setup — repository scaffolding is in place. Application code and `package.json` are coming soon.
+
 ## Description
 
 This repository is the home for my internship capstone work. The goal is to build a complete Node.js project from the ground up while learning how to collaborate effectively with AI tools, write clean code, and maintain a professional repository that is easy for others to understand and run.
